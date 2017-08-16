@@ -160,3 +160,40 @@ class Page extends React.Component {
 ```
 
 All state is initialised inside the `constructor` method of the Component and is available throughout the Component as `this.state`. A small note here is that the state cannot be directly mutated. Any change to the state *must* happen within a `this.setState()` call, as you can see inside the `changeSlide` method. This is due to the fact that *immutability* is a big part of React. You cannot directly modify state.
+
+Now about *props*. *Props* are data sent from the *parent* component. Sending data is similar to adding HTML attributes.
+
+```jsx
+...
+<Carousal image = { this.state.images[current] } />
+...
+```
+
+Here we send data regarding the image to be rendered to the `<Carousal>` component. All the data passed to the component by the *parent* is available inside the component in `this.props`. To highlight this, let me show you what the internals of `<Carousal>` would look like.
+
+
+```jsx
+...
+
+class Carousal extends React.Component {
+    render () {
+        return (
+            <div>
+                <img src = { this.props.image } />
+            </div>
+        )
+        
+    }
+}
+
+export default Carousal 
+```
+
+`this.props` holds all the data passed down from the *parent*. `this.props.image` holds the image data since we passed down the data through the image variable - `<Carousal image = { ... } />`. If we had passed it down through some other variable, say `<Carousal variableHoldingImgData = { ... } />`, it would be available inside the `<Carousal>` component's props as `this.props.variableHoldingImgData`
+
+
+## Moving on
+
+Now that we have a grasp of what a React component is and it's various parts, how about we give the first exercise a try? :smile:
+
+[Exercise 1 - Building a simple React Component] 
