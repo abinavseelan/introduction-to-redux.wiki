@@ -1,4 +1,4 @@
-## React is taking over the world
+> React is taking over the world
 
 With many companies picking up React (and it's sister libraries) for their front-end client-side layer, or looking to migrate their existing stack to React, React is pretty much everywhere right now. And for a pretty good reason too.
 
