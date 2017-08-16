@@ -1,1 +1,10 @@
-Welcome to the introduction-to-redux wiki!
+Hola!
+
+This is a complete walkthrough of what was covered during the talk. The talk primarily revolved around two exercises. Each exercise has the context, the problem statement and a run-down of the solution :smile:
+
+[A brief introduction to React]
+[Exercise 1] - Building a simple React Component that relies on internal state to function
+
+[How does Redux fit into all this?]
+[Exercise 2] - Moving all state to Redux.
+
