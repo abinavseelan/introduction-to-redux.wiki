@@ -89,7 +89,11 @@ As the comments suggest, one way we can know what button has been clicked is by 
 We can access the state variables via `this.state`. Any time there is a change to this state, the component will re-render and the count in the `<h1>` tag will update!
 
 ```jsx
+...
+
   <h1>{`Counter: ${this.state.count}`}</h1>
+
+...
 ```
 
 ## Moving on
