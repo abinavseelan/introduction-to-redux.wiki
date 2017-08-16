@@ -196,4 +196,4 @@ export default Carousal
 
 Now that we have a grasp of what a React component is and it's various parts, how about we give the first exercise a try? :smile:
 
-[Exercise 1 - Building a simple React Component] 
+[Exercise 1 - Building a simple React Component](https://github.com/abinavseelan/introduction-to-redux/wiki/Exercise-1-:-Building-a-simple-React-Component)
